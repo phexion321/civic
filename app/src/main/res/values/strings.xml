@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Civic</string>
+    <string name="welcome_guest">Welcome, Guest</string>
+    <string name="civic_dashboard">Civic Dashboard</string>
+    <string name="report_new_issue">Report New Issue</string>
+    <string name="logout">Logout</string>
+    <string name="login_to_report">Login to Report</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account_prompt">Don\'t have an account? Create one</string>
+    <string name="report_an_issue">Report an Issue</string>
+    <string name="select_category">Select Category</string>
+    <string name="location">Location</string>
+    <string name="location_hint">Where is this happening?</string>
+    <string name="description">Description</string>
+    <string name="description_hint">Provide more details...</string>
+    <string name="evidence">Evidence</string>
+    <string name="capture_photo">Capture Photo</string>
+    <string name="no_photo_captured">No photo captured</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="create_account">Create Account</string>
+    <string name="username">Username</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="phone_hint">Your phone number</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="already_have_account">Already have an account? Sign In</string>
+    <string name="like">Like</string>
+    <string name="comment">Comment</string>
+    <string name="share">Share</string>
+</resources>
